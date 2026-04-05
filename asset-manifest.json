@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/car-race/static/css/main.ce1e9dbc.css",
+    "main.js": "/car-race/static/js/main.5b32b432.js",
+    "static/js/453.32a20bf5.chunk.js": "/car-race/static/js/453.32a20bf5.chunk.js",
+    "static/media/engine.mp3": "/car-race/static/media/engine.75084fb5e960119ca6af.mp3",
+    "static/media/crash.mp3": "/car-race/static/media/crash.2a67afe95a6d8669b1e8.mp3",
+    "static/media/enemy.png": "/car-race/static/media/enemy.34bcca44d68a90def6b9.png",
+    "static/media/car.png": "/car-race/static/media/car.25627211efdf5afe9cab.png",
+    "index.html": "/car-race/index.html",
+    "main.ce1e9dbc.css.map": "/car-race/static/css/main.ce1e9dbc.css.map",
+    "main.5b32b432.js.map": "/car-race/static/js/main.5b32b432.js.map",
+    "453.32a20bf5.chunk.js.map": "/car-race/static/js/453.32a20bf5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce1e9dbc.css",
+    "static/js/main.5b32b432.js"
+  ]
+}
