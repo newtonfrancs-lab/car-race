@@ -1,16 +1,15 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Game from "./pages/Game";
+import Home from "./pages/Home";
 
 function App() {
   return (
-    <Router>
+    <BrowserRouter basename="/car-race">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/game" element={<Game />} />
       </Routes>
-    </Router>
+    </BrowserRouter>
   );
 }
 
