@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Background */
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #111, #000);
+  overflow: hidden;
+  z-index: -1;
+}
+
+/* Moving lights */
+.bg::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 200%;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,0,0,0.1) 0px,
+    rgba(255,0,0,0.1) 5px,
+    transparent 5px,
+    transparent 15px
+  );
+  animation: move 0.3s linear infinite;
+}
+
+@keyframes move {
+  from {transform: translateY(0);}
+  to {transform: translateY(40px);}
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.title {
+  font-size: 4rem;
+  color: red;
+  text-shadow: 0 0 20px red, 0 0 40px red;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  color: white;
+  margin: 20px 0;
+}
+
+/* Button */
+.start-btn {
+  padding: 15px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, red, orange);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px red;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: rgba(255,0,0,0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px red;
+}
